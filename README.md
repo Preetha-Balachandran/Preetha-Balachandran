@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Preetha Balachandran 👋
 
-<!--
-**Preetha-Balachandran/Preetha-Balachandran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 MCA Graduate
+- 💻 Software Developer
+- 🌱 Learning AI, Machine Learning and Cloud Technologies
+- 🔍 Interested in Backend Development, Data Engineering and AI
+- 🚀 Passionate about solving real-world problems through software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### Languages
+- Python
+- Java
+- SQL
+- JavaScript
+
+### Web Development
+- HTML
+- CSS
+- Django
+- Flask
+
+### Database
+- PostgreSQL
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+
+## 📚 Currently Learning
+
+- AWS Cloud
+- Artificial Intelligence
+- Machine Learning
+- Data Engineering
+- System Design
+
+## 📫 Connect
+
+Always learning and building new projects.
